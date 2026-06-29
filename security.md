@@ -216,7 +216,7 @@ Yes — the mod includes a settings menu where you can enable/disable individual
 
 **Arc Raiders Cheat Free** gives you the ultimate advantage in every match. Updated for July 2026 with Aimbot, ESP, Radar, Wallhack, and more. No keys. No payments. Just results.
 
-**Arc Raiders ultimate advantage. Full cheat suite. Free. No keys.**
+**Dominate Arc Raiders with the ultimate cheat suite. Completely free. No keys. No payments.**
 
 <div align="center">
 
